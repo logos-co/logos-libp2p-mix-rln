@@ -23,7 +23,7 @@ a reproducible fixture run:
 | --- | --- |
 | [nim-libp2p-mix-ffi](https://github.com/logos-co/nim-libp2p-mix-ffi) | `c5ece5fb8e5f1a31724c6f7537d0bdc7d0fd802d` |
 | [logos-rln-modules](https://github.com/logos-co/logos-rln-modules) | `91ecf7f042b8ffde86e5a1d38c441e988683bf1c` |
-| [logos-delivery-module](https://github.com/logos-co/logos-delivery-module) | `7d2e057687c170e93a34f519d682b1d84294b2d1` |
+| [logos-delivery-module](https://github.com/logos-co/logos-delivery-module) | `acfe1027050fd5eb9e6283daec77ba41634a5473` |
 | [logos-rln-e2e](https://github.com/logos-co/logos-rln-e2e) | `f3ec16e31b00d0d44e2e389236e9e642a34480be` |
 | [logos-lez-rln](https://github.com/logos-co/logos-lez-rln) | `387d9c1f6b353fa3d44cd10e459ec7729d9318a7` |
 
@@ -112,7 +112,7 @@ nix build .#lgx --no-write-lock-file --out-link result-mix
 nix build .#liblogos_rln_module-lgx --no-write-lock-file --out-link result-rln
 nix build .#liblogos_lez_rln_module-lgx --no-write-lock-file --out-link result-lez-rln
 
-DELIVERY_MODULE_REV=7d2e057687c170e93a34f519d682b1d84294b2d1
+DELIVERY_MODULE_REV=acfe1027050fd5eb9e6283daec77ba41634a5473
 DELIVERY_FLAKE="github:logos-co/logos-delivery-module/$DELIVERY_MODULE_REV"
 nix build "${DELIVERY_FLAKE}#lgx" --no-write-lock-file --out-link result-delivery
 nix build "${RLN_E2E_ROOT}#logoscore" --no-write-lock-file --out-link result-logoscore
