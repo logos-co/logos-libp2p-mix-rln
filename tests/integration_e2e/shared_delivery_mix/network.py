@@ -135,7 +135,7 @@ def start_delivery(node, peers, *, service=False):
     address = None
     def listening():
         nonlocal address
-        text = str(call(node, DELIVERY, "getNodeInfo", "MyMultiaddresses"))
+        text = str(call(node, DELIVERY, "getNodeInfo", "Multiaddrs"))
         found = re.search(r"/ip4/127\.0\.0\.1/tcp/\d+/p2p/[A-Za-z0-9]+", text)
         if found:
             address = found.group()
